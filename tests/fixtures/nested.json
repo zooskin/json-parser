@@ -1,0 +1,13 @@
+{
+  "users": [
+    {"id": 1, "name": "Alice", "active": true, "score": null},
+    {"id": 2, "name": "Bob",   "active": false, "score": 42},
+    {"id": 3, "name": "Carol", "active": true,  "score": 88}
+  ],
+  "meta": {
+    "total": 3,
+    "page": 1,
+    "empty_field": "",
+    "empty_list": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "broken": true,
+  "missing_quote: "value",
+  "trailing_comma": 1,
+}

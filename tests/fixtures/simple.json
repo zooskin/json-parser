@@ -1,0 +1,9 @@
+{
+  "name": "Alice",
+  "age": 30,
+  "address": {
+    "city": "Seoul",
+    "zip": "04524"
+  },
+  "tags": ["python", "json"]
+}
